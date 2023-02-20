@@ -2,3 +2,5 @@
 
 Hola mundo
 
+To more information 
+[write us](Contact)
